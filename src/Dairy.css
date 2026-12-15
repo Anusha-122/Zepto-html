@@ -1,0 +1,79 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #fff8f5, #f4efff);
+}
+
+/* Sidebar Navigation */
+.side-navibar {
+    width: 260px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 35px 18px;
+    background: linear-gradient(180deg, #e8dcff, #f5dff0);
+    box-shadow: 4px 0 15px rgba(130, 100, 160, 0.12);
+}
+
+/* Navigation List */
+.side-navibar ul {
+    list-style: none;
+}
+
+/* Navigation Items */
+.side-navibar ul li {
+    margin-bottom: 17px;
+}
+
+/* Navigation Links */
+.side-navibar ul li a {
+    display: block;
+    text-decoration: none;
+    color: #66527f;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 16px 18px;
+    border-radius: 14px;
+    transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+.side-navibar ul li a:hover {
+    background: #ffffff;
+    color: #b16b9e;
+    transform: translateX(7px);
+    box-shadow: 0 5px 12px rgba(140, 100, 160, 0.12);
+}
+
+/* Active Link */
+.side-navibar ul li:first-child a {
+    background: #ffffff;
+    color: #a66bba;
+    border-left: 5px solid #c69bea;
+    box-shadow: 0 4px 12px rgba(140, 100, 160, 0.12);
+}
+
+/* Active Hover */
+.side-navibar ul li:first-child a:hover {
+    background: #fff0f8;
+}
+
+/* Main Content Heading */
+body::after {
+    content: "Dairy, Bread & Eggs";
+    position: absolute;
+    left: 310px;
+    top: 45%;
+    font-size: 36px;
+    font-weight: 700;
+    color: #a17ac5;
+    letter-spacing: 1px;
+}
